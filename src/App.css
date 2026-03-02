@@ -36,3 +36,34 @@
     transform: rotate(360deg);
   }
 }
+
+
+.input-default {
+
+  outline: none;
+}
+
+.input-error {
+  border: 1px solid red;
+  outline: none;
+}
+
+.input-success {
+  border: 1px solid green;
+  outline: none;
+}
+
+h5{
+  padding: 0;
+  margin: 5px 0;
+}
+
+div {
+  display: flex;
+  justify-content: center;
+   margin: 25px 0;
+}
+
+form{
+  text-align: center;
+}
